@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+    {% for member in team %}
+        <div class="team-member {% if member.role == 'Team Lead' %}team-lead{% endif %}">
+            <img src="{{ url_for('static', filename='images/' + member.photo) }}" alt="{{ member.name }}">
+            <div>
+                <h3>{{ member.name }}</h3>
+                <p><strong>{{ member.role }}</strong></p>
+                {% if member.role == "Team Lead" %}
+                    <p style="color: #28a745;"><strong>★ Team Lead</strong></p>
+                {% endif %}
+            </div>
+        </div>
+    {% endfor %}
+{% endblock %}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Team</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👥 Meet Our Team</h1>
+            <hr>
+        </header>
+
+        {% block content %}{% endblock %}
+
+        <footer>
+            <hr>
+            <p style="text-align: center;">&copy; 2025 Our Company</p>
+        </footer>
+    </div>
+</body>
+</html>
